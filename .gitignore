@@ -1,0 +1,12 @@
+# API keys — NUNCA comitar
+.env
+
+# Imagens geradas
+output/
+
+# Prompts temporários
+prompts.json
+
+# Python
+__pycache__/
+*.pyc
